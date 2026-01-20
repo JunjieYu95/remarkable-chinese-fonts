@@ -1,0 +1,12 @@
+#!/bin/bash
+# reMarkable Configuration
+# Copy this file to config.sh and edit with your settings
+# DO NOT commit config.sh to version control!
+
+# reMarkable IP address
+# USB connection: 10.11.99.1 (default)
+# Wi-Fi connection: Check Settings > About > Network on your device
+REMARKABLE_IP="10.11.99.1"
+
+# SSH password (found in Settings > About > SSH on your reMarkable)
+REMARKABLE_PASSWORD="your_password_here"

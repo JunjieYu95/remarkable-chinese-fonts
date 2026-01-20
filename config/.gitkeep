@@ -1,0 +1,3 @@
+# Configuration files are stored here
+# Copy config.example to config.sh and edit with your settings
+# Config files are gitignored to protect your password

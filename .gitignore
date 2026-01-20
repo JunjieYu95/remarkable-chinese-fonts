@@ -1,0 +1,26 @@
+# Configuration files (contain sensitive data)
+config/config.sh
+config/*.config
+.remarkable_config*
+
+# Font files (large binary files)
+fonts/*.ttf
+fonts/*.otf
+fonts/*.ttc
+*.ttf
+*.otf
+*.ttc
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+
+# SSH keys (if generated locally)
+*.pem
+id_rsa*
+known_hosts
+
+# Backup files
+*.backup
+*.bak
